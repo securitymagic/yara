@@ -21,6 +21,7 @@ rule DragonsGate_SharedConstant_LFSR_Hunt_20261120
         }
 
         $constant3= { FC E3 F2 3A 93 1A 2C 59 32 01 34 7D 66 4D EF B1 7F 69 00 4F 33 78 89 07 70 69 AB 14 9C 2F 32 6F }
+        $constant4= { 42 46 45 41 34 45 45 38 45 46 39 33 34 42 45 37 41 32 42 34 43 36 34 41 30 42 41 44 31 45 39 32 }
         $lfsr_seed = { 00 00 00 95 }
 
     condition:
